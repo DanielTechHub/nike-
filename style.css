@@ -1,0 +1,466 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+} 
+
+body{ 
+    background-image: url(img/WhatsApp\ Image\ 2026-02-10\ at\ 5.48.29\ PM.jpeg);  
+    height: 70vh; 
+    background-position:center; 
+    color: white; 
+    /* background-repeat: no-repeat; */
+    background-size: cover;
+ } 
+
+ 
+.navbar ul li{ 
+    display: inline; 
+    list-style: none; 
+    font-size: 20px; 
+} 
+
+.navbar li a{ 
+    text-decoration: none; 
+    padding-inline:20px ; 
+    color: red;
+    /* color: rgb(249, 246, 246); */
+}  
+
+.navbar li a:hover{ 
+    /* color: rgb(6, 6, 6);  */ 
+    color: white;
+    font-size: medium;
+}
+
+
+ .navbar{ 
+    display: flex; 
+    justify-content: space-between;
+    align-items: center; 
+    padding: 10px 90px; 
+    background-color: rgb(18, 17, 17);
+ } 
+
+ .navbar img{ 
+    width: 90px; 
+    height: 90px; 
+    border-radius: 50%; 
+    object-fit: cover;
+ }  
+
+ 
+
+ .hero{ 
+    display: flex; 
+    justify-content: space-around; 
+    align-items: center; 
+    /* margin-top: 20px; */
+ }  
+
+ .hero h1{ 
+    padding-top: 10px;
+    font-size: 50px; 
+    width: 50%; 
+    text-transform: uppercase;
+ } 
+
+ .hero span{ 
+    color: red;
+ } 
+
+ .hero p{ 
+    width: 300px;  
+    margin-top: 10px;
+    line-height: 1.5;
+ } 
+
+ .hero .btn{  
+    margin-top: 15px;
+    padding: 10px; 
+    width: 120px; 
+    border: none;
+    border-radius: 15px; 
+    background-color: red; 
+    color: white;
+ }  
+
+ .hero .stats{ 
+    display: flex; 
+    margin-top: 20px; 
+    gap: 20px;
+ } 
+
+ .hero .users{  
+    font-size: 20px;
+    color: red;
+ } 
+
+ .hero .users p{ 
+    color: white;
+ } 
+
+ .hero img{ 
+    border-radius: 10px;
+ } 
+
+.about{ 
+    display: flex; 
+    justify-content: space-around; 
+    align-items: center;  
+    margin-top: 90px; 
+    line-height: 1.5;
+} 
+
+.about img{ 
+    width: 300px; 
+    height: 300px; 
+    border-radius: 10px;
+} 
+
+.about h2{  
+    color: red;
+    text-decoration: underline;
+    font-size: 50px;
+} 
+
+.about p{ 
+    margin-top: 10px;
+    width: 400px;
+} 
+
+.about ul li{ 
+    margin-top: 20px; 
+    margin-left: 10px; 
+    font-size: 15px;
+}  
+
+.grid-card{
+   display: grid;
+   grid-template-columns: repeat(3,1fr); 
+   margin:20px 60px;  
+   margin: 50px;
+   margin-left: 110px; 
+    background-color: rgb(58, 3, 3);
+} 
+
+/* .grid-card .img :hover{ 
+    transition: ease-in 0.9s; 
+    transform: scale(1.02);
+} */
+
+.grid-card .img{
+   width: 300px;
+   height: 250px;  
+   padding-top: 20px;
+   border-radius: 10px;
+}
+
+.categories h2{  
+   text-transform: uppercase;
+   margin-left: 100px; 
+   margin-top: 30px; 
+   font-size: 40px; 
+   color: red;
+}  
+
+.categories .card .buy{  
+   margin-bottom: 10px;
+   padding: 7px;   
+   width: 100px; 
+   border-radius: 10px; 
+   color: red;
+} 
+
+.categories .card .buy:hover{ 
+   font-size: medium; 
+   color: black ;
+}
+
+.categories .category-btn{  
+   display: inline; 
+   margin-top: 20px; 
+   margin-left: 90px;
+   padding: 7px; 
+   border-radius: 10px; 
+   color: red;
+   /* width: 90px; */
+} 
+
+.categories .category-btn:hover{ 
+   font-size: medium; 
+   color: black;
+} 
+
+.categories .active{ 
+   background-color: red; 
+   color: white;
+   padding: 15px; 
+   width: 70px;
+} 
+
+.product .product-head{ 
+   display: flex; 
+   justify-content: space-around; 
+   align-items: center; 
+   padding: 1px 30px;   
+   /* margin-bottom: 70px; */
+}  
+
+.product .product-body{ 
+   line-height: 1.8; 
+   margin-left: 70px; 
+}  
+
+.product-body ul li{ 
+   margin-left: 30px;
+   line-height: 1.8;
+} 
+
+.product .product-body .gear{ 
+   font-size: 20px; 
+   margin-bottom: 10px;
+}
+
+.product .product-body h2{ 
+   text-transform: uppercase;
+   font-size: 40px; 
+   margin-bottom: 30px; 
+   color: red;
+}
+
+.product .product-body h3{  
+   margin-top: 10px; 
+   margin-bottom: 15px;
+   font-size: 40px; 
+   color: red;
+}  
+/* 
+.review{ 
+   background-color: rgb(58, 3, 3);
+}  */
+
+.review .review-head{ 
+   display: flex; 
+   justify-content: space-around; 
+   align-items: center; 
+   gap: 20px; 
+   padding: 25px 50px; 
+   /* background-color: rgb(58, 3, 3); */
+}  
+
+.review .view-once{ 
+   display: flex; 
+   justify-content: space-between; 
+   align-items: center; 
+   padding: 20px 60px;
+} 
+
+.review .view-once h2{ 
+   font-size: 30px; 
+   text-transform: uppercase; 
+   color: red;
+} 
+
+.review .view-once .btc-lord{ 
+   width: 150px;
+   padding: 9px; 
+   border-radius: 15px; 
+   background-color: red; 
+   color: white;
+} 
+
+.review .view-once .btc-lord:hover{ 
+   font-size: medium; 
+   color: black;
+}
+
+.review .view{ 
+   padding: 10px 20px ; 
+   border-radius: 20px;
+   background-color: rgb(58, 3, 3);
+} 
+
+.review .review-head h4{  
+   margin: 20px 0;
+   text-transform: uppercase;
+} 
+
+
+.footer{
+    background: rgb(18, 16, 16);
+    color: white;
+    padding: 60px 80px;
+}
+
+.footer-container{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 40px;
+}
+
+
+.footer .footer-container img{  
+    width: 90px; 
+    height: 90px; 
+    border-radius: 50%; 
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+
+.footer-box p{
+    font-size: 14px;
+    color: rgb(172, 172, 172);
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+
+.footer-box h3{
+    margin-bottom: 15px;
+}
+
+
+.footer-box ul{
+    list-style: none;
+}
+
+.footer-box ul li{
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: rgb(181, 180, 180);
+}
+
+
+.subscribe-box{
+    display: flex;
+    border: 1px solid rgb(66, 65, 65);
+    border-radius: 8px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 280px;
+}
+
+.subscribe-box input{
+    padding: 10px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+}
+
+.subscribe-box button{
+    background: rgb(58, 3, 3);
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    color: rgb(19, 19, 19);
+}
+
+.social-icons i{
+    margin-right: 15px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-icons i:hover{
+    color: rgb(58, 3, 3);
+} 
+
+
+@media screen and (max-width:850px) {  
+
+    body{ 
+      background-repeat: repeat-y;
+    }
+
+   .navbar ul li{ 
+      display: none;
+   } 
+
+   .hero{ 
+      flex-direction: column-reverse;
+   } 
+
+   .hero-text{ 
+      margin-left: 260px;
+   }  
+
+   .hero .stats{ 
+      gap: 0px;
+   }
+
+   .hero .hero-img{ 
+      margin-top: 30px;
+      width: 350px;
+   } 
+
+   .about{ 
+      flex-direction: column-reverse;
+   } 
+
+   .about .about-body{ 
+      margin-left: 30px;
+   } 
+
+   .about p{ 
+      width: 350px;
+   }  
+
+   .categories h2{ 
+      margin-left: 40px;
+   }
+
+   .categories .active{ 
+      margin-left: 30px; 
+      width: 100px;
+   }
+
+   .categories .category-btn{ 
+      display: grid; 
+      grid-template-columns: 1fr;  
+      margin-left: 20px; 
+      margin-bottom: 9px;
+      width: 200px;
+   }
+
+   .grid-card{ 
+       grid-template-columns: 1fr; 
+       margin: 0; 
+       padding-left: 30px;
+   }  
+
+   .product .product-head{ 
+      flex-direction: column; 
+      margin: 0; 
+      padding: 0; 
+      margin-right: 80px;
+   } 
+
+   .product .video{ 
+      width: 400px; 
+      margin-bottom: 30px;
+   } 
+
+   .review .review-head{ 
+      flex-direction: column;
+   }  
+
+   .review .view-once{  
+      flex-direction: column;
+      /* gap: 20px; */
+   }  
+
+   .review .view-once .btc-lord{ 
+      margin-right: 120px; 
+      margin-top: 20px;
+   } 
+
+   .footer-container{ 
+      grid-template-columns: 1fr;
+   }
+
+}
